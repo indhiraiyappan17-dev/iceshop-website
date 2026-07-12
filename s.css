@@ -1,0 +1,226 @@
+/* ================================================
+   GLOBAL / BASE STYLES
+   These rules apply to the whole page unless
+   something more specific overrides them.
+   ================================================ */
+
+* {
+  /* Reset default spacing so every browser starts the same way */
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* A simple, readable font stack */
+  font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+
+  /* Soft pastel pink background for a friendly ice cream feel */
+  background-color: #fff6f8;
+
+  /* Main text color - a warm brown, like chocolate */
+  color: #5a3d2b;
+
+  line-height: 1.6;
+}
+
+/* ================================================
+   HEADER
+   ================================================ */
+
+header {
+  background-color: #ffb6c1; /* soft pink */
+  text-align: center;        /* centers all header content */
+  padding: 40px 20px;
+  border-bottom: 5px solid #ff8fa3;
+}
+
+header h1 {
+  font-size: 2.8rem;
+  color: #7a2e3d;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.1rem;
+  color: #6b3f45;
+  margin-bottom: 20px;
+  text-align:center;
+}
+
+/* ================================================
+   NAVIGATION MENU
+   ================================================ */
+
+nav ul {
+  list-style: none;     /* removes the bullet points */
+  display: flex;        /* lines the links up horizontally */
+  justify-content: center;
+  gap: 30px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #7a2e3d;
+  font-weight: bold;
+  font-size: 1rem;
+  padding: 8px 16px;
+  border-radius: 20px;   /* rounded corners on the links */
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Hover effect: link background changes color when the mouse is over it */
+nav a:hover {
+  background-color: #7a2e3d;
+  color: #ffffff;
+}
+
+/* ================================================
+   MAIN SECTIONS (shared spacing for all sections)
+   ================================================ */
+
+section {
+  max-width: 1000px;
+  margin: 0 auto;      /* centers the section on the page */
+  padding: 50px 20px;
+}
+
+section h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: #7a2e3d;
+  margin-bottom: 20px;
+}
+
+/* ================================================
+   ABOUT SECTION
+   ================================================ */
+
+#about p {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 1.05rem;
+}
+
+/* ================================================
+   FLAVORS SECTION
+   ================================================ */
+
+/* Flexbox layout: cards sit side by side and wrap on smaller screens */
+.flavor-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
+
+.flavor-card {
+  background-color: #ffffff;
+  border: 2px solid #ffd6e0;
+  border-radius: 16px;      /* rounded corners for a soft look */
+  padding: 15px;
+  width: 240px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+background-color: #e2d2cf;
+
+  /* Smooth transition for the hover effect below */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+body{
+    background-color: rgb(251, 212, 219)
+}
+
+.flavor-card img {
+  height: 200px;
+  width: 150px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+
+}
+
+.flavor-card h3 {
+  color: #d6336c;
+  margin-bottom: 8px;
+  font-size: 1.2rem;
+}
+
+.flavor-card p {
+  font-size: 0.95rem;
+  color: #6b4a45;
+}
+
+/* Hover effect: card lifts up slightly and shadow gets bigger */
+.flavor-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* ================================================
+   CONTACT SECTION
+   ================================================ */
+
+#contact {
+  background-color: #f7e1e6;
+  border-radius: 16px;
+}
+
+#contact p {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+#contact h3 {
+  text-align: center;
+  margin-top: 20px;
+  color: #7a2e3d;
+}
+
+.hours-list {
+  list-style: none;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.hours-list li {
+  padding: 5px 0;
+}
+
+/* ================================================
+   FOOTER
+   ================================================ */
+
+footer {
+  background-color: #7a2e3d;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+}
+
+/* ================================================
+   BASIC RESPONSIVE DESIGN
+   On smaller screens (phones), stack the nav links
+   and shrink the heading a bit.
+   ================================================ */
+
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  header h1 {
+    font-size: 2.1rem;
+    text-align: center;
+  }
+
+  .flavor-card {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+h1{
+    text-align: center;
+}
